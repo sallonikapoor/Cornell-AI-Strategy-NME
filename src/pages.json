@@ -669,33 +669,43 @@
         "label": "Overview"
       },
       {
-        "id": "training",
+        "id": "why",
         "number": "01",
+        "label": "Why this matters"
+      },
+      {
+        "id": "training",
+        "number": "02",
         "label": "Training data"
       },
       {
         "id": "open",
-        "number": "02",
+        "number": "03",
         "label": "Open and closed models"
       },
       {
         "id": "control",
-        "number": "03",
+        "number": "04",
         "label": "Who controls the company"
       },
       {
         "id": "safety",
-        "number": "04",
+        "number": "05",
         "label": "Safety and military use"
       },
       {
+        "id": "debates",
+        "number": "06",
+        "label": "Where leaders disagree"
+      },
+      {
         "id": "work",
-        "number": "05",
+        "number": "07",
         "label": "What this means for us"
       },
       {
         "id": "thanks",
-        "number": "06",
+        "number": "08",
         "label": "Thank you"
       }
     ],

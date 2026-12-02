@@ -69,3 +69,11 @@ html:has(body.week-nine){scroll-behavior:auto;scroll-padding-top:0}
 .week-nine .callout.discuss .discuss-question{font-size:22px;line-height:1.4;font-weight:600;margin:12px 0}
 .week-nine .callout.discuss .follow-up{font-size:15px;color:var(--muted)}
 .week-nine .section-bridge,.week-nine h1,.week-nine h2,.week-nine h3{overflow-wrap:anywhere}
+.week-nine .step-strip.six-steps{grid-template-columns:repeat(3,minmax(0,1fr))}
+.week-nine .step-strip.six-steps>div:nth-child(3):after{display:none}
+.week-nine .plain-grid.three-up{grid-template-columns:repeat(3,minmax(0,1fr))}
+.week-nine .viewpoint h4{font-size:19px}
+.week-nine .viewpoint .role{font-size:13px;color:var(--muted);margin-top:4px}
+.week-nine .viewpoint .role+p{margin-top:12px}
+@media (max-width:900px){.week-nine .step-strip.six-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.week-nine .plain-grid.three-up{grid-template-columns:1fr}}
+@media (max-width:640px){.week-nine .step-strip.six-steps{grid-template-columns:1fr}}
