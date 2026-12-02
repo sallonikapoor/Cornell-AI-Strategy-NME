@@ -8,6 +8,6 @@
   {"week": 7, "date": "2026-11-11", "title": "APIs & Automation", "link": "week-7/", "status": "available"},
   {"week": 8, "date": "2026-11-18", "title": "Retrieval & Grounding", "link": null, "status": "coming-soon"},
   {"week": null, "date": "2026-11-25", "title": "No NME (Thanksgiving break).", "link": null, "status": "break"},
-  {"week": 9, "date": "2026-12-02", "title": "Evaluation & Responsible AI", "link": null, "status": "coming-soon"},
+  {"week": 9, "date": "2026-12-02", "title": "AI Companies & Ethics", "link": "week-9/", "status": "available"},
   {"week": 10, "date": "2026-12-09", "title": "Portfolio Review", "link": null, "status": "coming-soon"}
 ]

@@ -1,0 +1,71 @@
+/* Week 9 extends the shared lesson shell. */
+html:has(body.week-nine){scroll-behavior:auto;scroll-padding-top:0}
+.week-nine{--lesson-anchor-offset:102px}
+.week-nine .chapter{scroll-margin-top:var(--lesson-anchor-offset)}
+.week-nine .chapter.closing{min-height:calc(100vh - var(--lesson-anchor-offset))}
+.week-nine .intro-meta,.week-nine .note{color:var(--muted)}
+.week-nine .plain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin:26px 0}
+.week-nine .plain-grid>article{border-top:1px solid var(--line);padding-top:20px;min-width:0}
+.week-nine .plain-grid h3,.week-nine .plain-grid h4{font-size:19px}
+.week-nine .plain-grid p{font-size:15px;margin-top:10px}
+.week-nine .plain-grid ul{padding-left:20px}
+.week-nine .plain-grid li,.week-nine .practice-list li{margin:12px 0}
+.week-nine .callout{padding:22px 26px;margin:28px 0;background:var(--wash);border-left:3px solid var(--red)}
+.week-nine .callout p{margin:10px 0 0}
+.week-nine .callout p:first-child{margin-top:0}
+.week-nine .table-scroll{border:1px solid var(--line)}
+.week-nine .table-scroll:focus-visible{outline:3px solid var(--red);outline-offset:4px}
+.week-nine .table-heading{font-size:19px;margin:26px 0 14px}
+.week-nine .step-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:24px 0;gap:24px}
+.week-nine .step-strip.five-steps{grid-template-columns:repeat(5,minmax(0,1fr))}
+.week-nine .step-strip>div{border-top:2px solid var(--ink);padding:16px 0;font-size:15px;position:relative}
+.week-nine .step-strip>div:not(:last-child):after{content:'→';position:absolute;right:-20px;top:16px;color:var(--red)}
+.week-nine .step-strip strong{display:block;font-size:19px}
+.week-nine .setup-steps{list-style:none;counter-reset:setup;padding:0;margin:30px 0}
+.week-nine .setup-steps>li{counter-increment:setup;position:relative;border-top:2px solid var(--ink);padding:28px 0 28px 56px;min-width:0}
+.week-nine .setup-steps>li:before{content:counter(setup,decimal-leading-zero);position:absolute;left:0;top:25px;font-size:26px;line-height:1.4;font-weight:700;color:var(--red)}
+.week-nine .setup-steps>li>h3{font-size:24px;line-height:1.4}
+.week-nine .setup-steps ul{padding-left:20px}
+.week-nine .setup-steps ul li{margin:10px 0}
+.week-nine .done-when{padding:14px 18px;background:var(--wash);color:var(--ink)}
+.week-nine .done-when:before{content:'✓';color:var(--red);font-weight:700;margin-right:10px}
+.week-nine .prompt-text{max-width:100%;min-width:0}
+.week-nine .prompt-heading h4{font-size:20px;line-height:1.4}
+.week-nine .copy-prompt{flex-shrink:0;min-height:44px}
+.week-nine .submit-line .text-button{font-size:21.3px}
+.week-nine .checklist{list-style:none;padding:0;margin:24px 0}
+.week-nine .checklist li{position:relative;padding:14px 0 14px 28px;border-bottom:1px solid var(--line)}
+.week-nine .checklist li:before{content:'☐';position:absolute;left:0;color:var(--red)}
+.week-nine code{overflow-wrap:anywhere}
+@media(max-width:1100px){
+.week-nine .step-strip,.week-nine .step-strip.five-steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+.week-nine .step-strip>div:after{display:none}
+.week-nine .prompt-heading{flex-wrap:wrap;gap:12px}
+.week-nine .setup-steps>li{padding-left:44px}
+}
+@media(max-width:850px){.week-nine{--lesson-anchor-offset:150px}}
+@media(max-width:600px){
+.week-nine .plain-grid,.week-nine .step-strip,.week-nine .step-strip.five-steps{grid-template-columns:1fr;gap:18px}
+.week-nine .intro-meta{display:flex;flex-wrap:wrap;gap:8px 18px;letter-spacing:.7px}
+.week-nine .intro-meta span{margin:0}
+.week-nine .intro-meta span+span:before{content:none}
+.week-nine .setup-steps>li{padding:24px 0}
+.week-nine .setup-steps>li:before{position:static;display:block;margin-bottom:8px}
+.week-nine .setup-steps>li>h3{font-size:22px}
+.week-nine .prompt-heading{align-items:flex-start;flex-direction:column}
+}
+@media(prefers-reduced-motion:reduce){.week-nine *{transition:none!important;animation:none!important}}
+
+.week-nine .table-scroll{max-width:100%;overflow-x:auto}
+.week-nine .raw-data table{min-width:650px}
+.week-nine .raw-data th:first-child,.week-nine .raw-data td:first-child{width:48px}
+.week-nine .data-blank,.week-nine .data-space{color:var(--muted)}
+@media(max-width:600px){.week-nine .technical-table table{min-width:38rem}}
+
+.week-nine tbody td{font-weight:400}
+.week-nine ul.timeline{list-style:none;padding-left:0;margin:26px 0}
+.week-nine ul.timeline li{border-bottom:1px solid var(--line);padding:16px 0;font-size:16px;overflow-wrap:anywhere}
+.week-nine ul.timeline li>strong:first-child{display:block;font-size:13px;text-transform:uppercase;letter-spacing:1.8px;color:var(--red);margin-bottom:10px}
+.week-nine .callout.discuss .discuss-question{font-size:22px;line-height:1.4;font-weight:600;margin:12px 0}
+.week-nine .callout.discuss .follow-up{font-size:15px;color:var(--muted)}
+.week-nine .section-bridge,.week-nine h1,.week-nine h2,.week-nine h3{overflow-wrap:anywhere}
