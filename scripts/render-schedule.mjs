@@ -4,7 +4,7 @@ const dateFormat = new Intl.DateTimeFormat('en-US', {month:'long', day:'numeric'
 const usedWeeks = new Set();
 
 const rows = weeks.map(item => {
-  if (!['available', 'coming-soon', 'break'].includes(item.status)) throw new Error('Invalid session status');
+  if (!['available', 'coming-soon', 'not-published', 'break'].includes(item.status)) throw new Error('Invalid session status');
   if (!/^\d{4}-\d{2}-\d{2}$/.test(item.date)) throw new Error('Use ISO dates');
   const date = new Date(`${item.date}T12:00:00Z`);
   if (Number.isNaN(date.valueOf())) throw new Error('Invalid date');
@@ -14,7 +14,7 @@ const rows = weeks.map(item => {
   }
   if (!Number.isInteger(item.week) || item.week < 1 || usedWeeks.has(item.week)) throw new Error('Invalid or duplicate week');
   usedWeeks.add(item.week);
-  const content = `<span class="schedule-week">Week ${item.week}</span> <time datetime="${escape(item.date)}">${dateFormat.format(date)}</time> <span class="schedule-title">${escape(item.title)}</span>`;
+  const content = `<span class="schedule-week">Week ${item.week}</span> <time datetime="${escape(item.date)}">${dateFormat.format(date)}</time> <span class="schedule-title">${escape(item.title)}${item.status === 'not-published' ? ' · Not published' : ''}</span>`;
   if (item.status === 'available') {
     if (!item.link || !/^[a-z0-9/-]+\/$/.test(item.link) || item.link.startsWith('/') || item.link.includes('..')) throw new Error('Use a relative lesson directory');
     if (!outputs.has(item.link + 'index.html')) throw new Error(`Missing lesson: ${item.link}`);

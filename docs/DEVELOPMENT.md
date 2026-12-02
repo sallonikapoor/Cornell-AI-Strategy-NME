@@ -46,7 +46,7 @@ The build reads only `src/`, validates the complete output, then replaces `dist/
 4. Update the corresponding schedule record in `src/data/weeks.json` with its title, `link: "week-N/"`, and `status: "available"`.
 5. Build, preview both the hub and lesson, and commit source changes. Unregistered lesson files and broken links fail the build.
 
-Upcoming weeks use a null link and `coming-soon` status. The Thanksgiving row has a null week number and `break` status. The template is intentionally excluded from the output.
+Upcoming weeks use a null link and `coming-soon` status. Unpublished entries retained from a completed semester use a null link and `not-published` status. The Thanksgiving row has a null week number and `break` status. The template is intentionally excluded from the output.
 
 ## Publish
 
@@ -61,7 +61,7 @@ Week 1 preserves the supplied lesson, exact practice prompts, submission link, a
 
 ## Documentation and screenshots
 
-The curriculum table in the README mirrors `src/data/weeks.json`. When the schedule changes, regenerate its rows from the week, date, title, and status fields; skip the break record and retain the November 25 break note. Mark `available` as Available and `coming-soon` as Upcoming. Only link lessons that exist.
+The curriculum table in the README mirrors `src/data/weeks.json`. When the schedule changes, regenerate its rows from the week, date, title, and status fields; skip the break record and retain the November 25 break note. Mark `available` as Available, `coming-soon` as Upcoming, and `not-published` as Not published. Only link lessons that exist.
 
 Screenshots are committed under `docs/screenshots/`: `hub-desktop.png`, `week-1-hero-desktop.png`, `week-1-failures-desktop.png`, `week-1-sort-desktop.png`, and `week-1-mobile.png`. Refresh them from the local build when the design changes. Desktop captures use 1440 × 1000 (1440 × 1200 for failure modes); mobile uses 390 × 844. The capability-sort capture shows a selected card and its explanation. These documentation files are not copied into `dist/`.
 
